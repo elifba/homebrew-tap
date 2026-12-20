@@ -10,6 +10,12 @@ class Onyx < Formula
   license "GPL-3.0-or-later"
   head "https://github.com/roktas/onyx.git", branch: "main"
 
+  bottle do
+    root_url "https://github.com/roktas/homebrew-tap/releases/download/onyx-1.0.0"
+    sha256 cellar: :any, arm64_tahoe:  "b2fea9f6edd5347ca874b766855f9653040db05723f8683d1ab44188e232f7d7"
+    sha256 cellar: :any, x86_64_linux: "84210801e27baed85a9da011385a6bd45b4f9e638aa08ed7b0075b2041400a7a"
+  end
+
   depends_on "pkgconf" => :build
   depends_on "cairo"
   depends_on "freetype"
