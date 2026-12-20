@@ -2,14 +2,6 @@
 
 Homebrew packages published by [Recai Oktaş](https://github.com/roktas).
 
-## Mainz
-
-[Mainz](https://github.com/roktas/mainz) composes PDF pages, edits declared styles, and prepares editable PDFs from SVG.
-
-```sh
-brew install roktas/tap/mainz
-```
-
 ## Toji
 
 [Toji](https://github.com/roktas/toji) creates editable PDFs from SVG and provides tools for PDF composition and styling.
