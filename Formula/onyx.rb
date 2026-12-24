@@ -3,15 +3,15 @@
 # Ruby toolkit and command-line tools for SVG.
 class Onyx < Formula
   desc "Ruby toolkit for creating SVG"
-  homepage "https://github.com/roktas/onyx"
-  url "https://github.com/roktas/onyx/archive/6ba6a8c932473e63f915ae9b7fbac7a9923cd981.tar.gz"
+  homepage "https://github.com/elifba/onyx"
+  url "https://github.com/elifba/onyx/archive/6ba6a8c932473e63f915ae9b7fbac7a9923cd981.tar.gz"
   version "1.0.0"
   sha256 "f75c89857d611ad4eeda20ed448aae8538bb9c02d1fb49864af14dd11174d8d0"
   license "GPL-3.0-or-later"
-  head "https://github.com/roktas/onyx.git", branch: "main"
+  head "https://github.com/elifba/onyx.git", branch: "main"
 
   bottle do
-    root_url "https://github.com/roktas/homebrew-tap/releases/download/onyx-1.0.0"
+    root_url "https://github.com/elifba/homebrew-tap/releases/download/onyx-1.0.0"
     sha256 cellar: :any, arm64_tahoe:  "b2fea9f6edd5347ca874b766855f9653040db05723f8683d1ab44188e232f7d7"
     sha256 cellar: :any, x86_64_linux: "84210801e27baed85a9da011385a6bd45b4f9e638aa08ed7b0075b2041400a7a"
   end
@@ -28,7 +28,7 @@ class Onyx < Formula
   depends_on "libxslt"
   depends_on "openssl@4"
   depends_on "pdfcpu"
-  depends_on "roktas/tap/toji"
+  depends_on "elifba/tap/toji"
   depends_on "ruby"
   depends_on "zlib-ng-compat"
 

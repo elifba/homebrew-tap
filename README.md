@@ -4,18 +4,18 @@ Homebrew packages published by [Recai Oktaş](https://github.com/roktas).
 
 ## Toji
 
-[Toji](https://github.com/roktas/toji) creates editable PDFs from SVG and provides tools for PDF composition and styling.
+[Toji](https://github.com/elifba/toji) creates editable PDFs from SVG and provides tools for PDF composition and styling.
 
 ```sh
-brew install roktas/tap/toji
+brew install elifba/tap/toji
 ```
 
 ## Onyx
 
-[Onyx](https://github.com/roktas/onyx) is a Ruby toolkit for creating SVG programmatically.
+[Onyx](https://github.com/elifba/onyx) is a Ruby toolkit for creating SVG programmatically.
 
 ```sh
-brew install roktas/tap/toji roktas/tap/onyx
+brew install elifba/tap/toji elifba/tap/onyx
 ```
 
 The formula installs the Ruby API, `onyx` and `imus`, the native export stack, Toji, and PDF tools.
